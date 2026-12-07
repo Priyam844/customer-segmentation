@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated outputs
+customer_segments.csv
+
+# Streamlit agent skills (environment-specific symlinks)
+.agents/skills/
+.claude/skills/

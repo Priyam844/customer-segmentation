@@ -1,0 +1,50 @@
+No.	Project Title	Project Question
+1	House Price Prediction	Develop a Linear Regression model to predict house prices based on area, bedrooms and location.
+2	Student Marks Prediction	Predict student examination marks based on study hours and attendance.
+3	Salary Prediction	Predict employee salary based on experience and education.
+4	Car Price Prediction	Estimate used car prices using mileage, model year and fuel type.
+5	Medical Insurance Cost Prediction	Predict insurance charges based on age, BMI and other features.
+6	Sales Forecasting	Predict future product sales using historical sales data.
+7	Electricity Consumption Prediction	Predict electricity consumption using historical usage patterns.
+8	Gold Price Prediction	Build a regression model to estimate gold prices.
+9	Flight Fare Prediction	Predict flight ticket prices based on airline, route and journey date.
+10	Restaurant Revenue Prediction	Predict restaurant revenue based on customers and operational factors.
+
+B. Classification-Based Projects
+No.	Project Title	Project Question
+11	Email Spam Detection	Classify emails as spam or not spam using Naive Bayes.
+12	Diabetes Prediction	Predict whether a person is diabetic using medical dataset features.
+13	Heart Disease Prediction	Develop a classification model to predict heart disease.
+14	Loan Approval Prediction	Predict whether a loan application should be approved or rejected.
+15	Customer Churn Prediction	Identify customers who are likely to leave a service.
+16	Employee Attrition Prediction	Predict employee resignation using HR data.
+17	Credit Card Fraud Detection	Classify transactions as fraudulent or legitimate.
+18	Fake News Detection	Identify fake and genuine news using NLP and classification algorithms.
+19	Student Pass/Fail Prediction	Predict student academic performance using attendance and assessment data.
+20	Breast Cancer Prediction	Classify tumors as benign or malignant using machine learning.
+
+2. Unsupervised Learning Projects
+No.	Project Title	Project Question
+21	Customer Segmentation	Apply K-Means clustering to group customers based on purchasing behavior.
+22	Mall Customer Segmentation	Segment customers based on annual income and spending score.
+23	Product Recommendation	Group similar products based on customer purchase patterns.
+24	Credit Card Customer Segmentation	Identify customer groups using transaction behavior.
+25	Network Traffic Clustering	Group network traffic patterns using K-Means clustering.
+26	Document Clustering	Group similar documents using TF-IDF and K-Means.
+27	Student Performance Clustering	Group students based on academic performance.
+28	Anomaly Detection	Identify unusual patterns in a dataset using Isolation Forest.
+29	E-commerce Customer Behaviour	Identify customer purchasing patterns using clustering.
+30	News Article Clustering	Group news articles based on their content.
+
+3. NLP and Machine Learning Projects
+No.	Project Title	Project Question
+31	Movie Review Sentiment Analysis	Classify movie reviews as positive or negative.
+32	Product Review Analysis	Analyze customer reviews and identify sentiment.
+33	Twitter Sentiment Analysis	Identify positive, negative and neutral tweets.
+34	Resume Screening System	Classify resumes based on job requirements.
+35	SMS Spam Detection	Detect spam messages using NLP and Naive Bayes.
+36	Language Detection	Identify the language of a given text.
+37	News Category Classification	Classify news articles into different categories.
+38	FAQ Chatbot	Build a simple FAQ chatbot using NLP and similarity matching.
+39	Toxic Comment Classification	Identify toxic and abusive comments.
+40	Automatic Text Summarization	Generate summaries from long documents using NLP techniques.
