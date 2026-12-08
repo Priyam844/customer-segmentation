@@ -215,22 +215,25 @@ def chart_snake(rfm_scaled, labels):
     return fig
 
 
-def chart_size_revenue(profile):
-    fig, axes = plt.subplots(1, 2, figsize=(14, 4.5))
-
+def chart_customer_count(profile):
+    fig, ax = plt.subplots(figsize=(8, 4.5))
     sns.barplot(data=profile, x="Segment", y="Customers", palette="Set2",
-                hue="Segment", legend=False, ax=axes[0])
-    axes[0].set_title("Customers per Segment")
-    axes[0].set_xlabel("")
-    axes[0].tick_params(axis="x", rotation=25)
-    axes[0].bar_label(axes[0].containers[0], fmt="%d", padding=3, fontsize=9)
+                hue="Segment", legend=False, ax=ax)
+    ax.set_title("Customers per Segment")
+    ax.set_xlabel("")
+    ax.tick_params(axis="x", rotation=25)
+    ax.bar_label(ax.containers[0], fmt="%d", padding=3, fontsize=9)
+    fig.tight_layout()
+    return fig
 
-    axes[1].pie(profile["Revenue_Share_%"], labels=profile["Segment"],
-                autopct="%1.1f%%", startangle=140,
-                colors=sns.color_palette("Set2", len(profile)),
-                wedgeprops={"edgecolor": "white"})
-    axes[1].set_title("Revenue Share per Segment")
 
+def chart_revenue_share(profile):
+    fig, ax = plt.subplots(figsize=(7, 5))
+    ax.pie(profile["Revenue_Share_%"], labels=profile["Segment"],
+           autopct="%1.1f%%", startangle=140,
+           colors=sns.color_palette("Set2", len(profile)),
+           wedgeprops={"edgecolor": "white"})
+    ax.set_title("Revenue Share per Segment")
     fig.tight_layout()
     return fig
 
@@ -344,9 +347,12 @@ with tabs[0]:
     st.subheader("How the customers are distributed")
     left, right = st.columns(2)
     with left:
-        st.pyplot(chart_size_revenue(profile))
+        st.pyplot(chart_customer_count(profile))
     with right:
-        st.pyplot(chart_radar(profile))
+        st.pyplot(chart_revenue_share(profile))
+
+    st.subheader("Segment profile (radar)")
+    st.pyplot(chart_radar(profile))
 
     st.subheader("Segment summary")
     summary = rfm.groupby("Segment").agg(
